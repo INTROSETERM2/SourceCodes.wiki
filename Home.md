@@ -17,11 +17,14 @@ throughout the program. Tabs shall not be used for indentation purposes.
 Examples:
 /* Indentation used in a loop construct. Four spaces are used for
 indentation. */
+
 for ( int i = 0 ; i < number_of_employees ; ++i )
 {
  total_wages += employee [ i ] . wages ;
 }
+
 // Indentation used in the body of a method.
+
 package void get_vehicle_info ( )
 {
  System.out.println ( “VIN: “ + vin ) ;
@@ -29,7 +32,9 @@ package void get_vehicle_info ( )
  System.out.println ( “Model: “ + model ) ;
  System.out.println ( “Year: “ + year ) ;
 }
+
 /* Indentation used in a conditional statement. */
+
  IF ( IOS .NE. 0 )
  WRITE ( * , 10 ) IOS
  ENDIF
