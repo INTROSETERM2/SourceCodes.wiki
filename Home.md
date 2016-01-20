@@ -1,6 +1,6 @@
 Welcome to the SourceCodes wiki!
 
-# 3.1 Indentation
+# Indentation
 Proper and consistent indentation is important in producing easy to read and maintainable
 programs. Indentation should be used to:
 
@@ -14,7 +14,9 @@ spaces is considered to be adequate. Once the programmer chooses the number of s
 to indent by, then it is important that this indentation amount be consistently applied
 throughout the program. Tabs shall not be used for indentation purposes.
 
-# 3.2 Inline Comments
+# Inline Comments
 Inline comments explaining the functioning of the subroutine or key aspects of the
 algorithm shall be frequently used. See section 4.0 for guidance on the usage of inline
 comments. 
+
+FROM: http://www.nws.noaa.gov/oh/hrl/developers_docs/General_Software_Standards.pdf
